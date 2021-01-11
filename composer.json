@@ -1,0 +1,11 @@
+{
+    "name": "rick21/advancephp",
+    "description": "my php oop practice",
+    "type": "project",
+    "require": {
+        "php": ">=7.0"
+    },
+    "autoload": {
+        "classmap": ["src/"]
+    }
+}
